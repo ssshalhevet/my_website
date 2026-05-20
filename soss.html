@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soos</title>
+    <style>
+        /* Base Canvas Background Setup */
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: #efece3; /* Cream/sand aesthetic background framing */
+            color: #0b0c10;
+            font-family: 'Courier New', Courier, monospace;
+            line-height: 1.5;
+            height: 100%;
+            letter-spacing: -1px;
+            overflow-x: hidden;
+
+
+            /* Forces the main browser window to be the only scroll container */
+            height: auto;
+            min-height: 100%;
+            overflow-x: hidden;
+            overflow-y: auto; 
+
+
+            /* RESPONSIVE SLEEK VIDEO EMBED CONTAINER */
+.video-wrapper-card {
+    background-color: #fbf9f3; /* Matching paper cream tone */
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    margin: 40px auto;
+    max-width: 750px; /* Limits size on massive desktop displays */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border-radius: 12px; /* Smooth elegant curved edges */
+}
+
+/* Header text for the video section */
+.video-wrapper-card h3 {
+    margin: 0 0 12px 0;
+    font-size: 1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #0b0c10;
+}
+
+/* Aspect-ratio lock prevents black side-bars on YouTube or Vimeo embeds */
+.video-responsive-box {
+    position: relative;
+    padding-bottom: 56.25%; /* Fixed mathematically to lock a perfect 16:9 widescreen ratio */
+    height: 0;
+    overflow: hidden;
+    background: #000;
+}
+
+/* Forces the inner iframe code block to expand to fill the wrapper perfectly */
+.video-responsive-box iframe,
+.video-responsive-box embed,
+.video-responsive-box object,
+.video-responsive-box video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0; /* Erases ugly default browser borders */
+}
+
+}    </style>
+
+
+</head>
+<body>
+
+<!-- VIDEO CONTAINER CARD -->
+<div class="video-wrapper-card">
+    
+    <div class="video-responsive-box">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GwutlBwwhw4?si=ByvUByuAZIZJH3Xz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
